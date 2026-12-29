@@ -3115,7 +3115,7 @@
 ### 2026 年 3 月 19 号添加
 
 #### 小鹿(全国旅居中) - [小红书](https://xhslink.com/m/9njPzLyGqiB)
-* :white_check_mark: [cat names](catnames.best)：猫咪起名/猫咪画廊展示
+* :white_check_mark: [cat names](https://catnames.best)：猫咪起名/猫咪画廊展示
 
 ### 2026 年 3 月 18 号添加
 
@@ -3640,7 +3640,7 @@
 #### Brian Chan - [Github](https://github.com/cwingho)
 * :x: [Collage87](https://collage87.com/)：创建精美网格照片
 
-#### WtecHtec(深圳) - [Github](https://github.com/WtecHtec), [博客](github.com/WtecHtec)
+#### WtecHtec(深圳) - [Github](https://github.com/WtecHtec), [博客](https://iam.xujingyichang.top/)
 * :white_check_mark: [SnapWrite](https://snapwrite.xujingyichang.top/)：专注微信公众号的 AI 自动排版工具。一键将文本转化为精美移动端布局，支持实时手机预览与富文本一键复制。
 
 #### lizhichao  - [Github](https://github.com/lizhichao)
@@ -4182,8 +4182,8 @@
 * :white_check_mark: [Image Describer](https://imagedescriber.cc/)： 利用AI为图片生成智能描述
 * :x: [Liquid Glass HQ](https://liquidglasshq.com/)： 液态玻璃资源收集站
 
-#### nnpyro(武汉) - [Github](https://github.com/nnpyro1/SyncTunnel/), [博客](nnpyro.fwh.is)
-* :white_check_mark: [SyncTunnel](nnpyro.fwh.is)：跨平台高效文件同步和远程管理软件
+#### nnpyro(武汉) - [Github](https://github.com/nnpyro1/SyncTunnel/), [博客](https://nnpyro.fwh.is)
+* :white_check_mark: [SyncTunnel](https://nnpyro.fwh.is)：跨平台高效文件同步和远程管理软件
 
 #### Ting
 * :white_check_mark: [Turbo Learn](https://turbo-learn.com/)：从文档、图片、拼音文件生成笔记的 AI 学习工具网站
@@ -5290,7 +5290,7 @@
 #### Ayden - [Github](https://github.com/Ayden-123)
 - :white_check_mark: [ImageToBlackAndWhite](https://imagetoblackandwhite.org/)：把彩色图片转成黑白图片
 
-#### alttextai-net - [GitHub](alttextai-net)
+#### alttextai-net - [GitHub](https://github.com/alttextai-net)
 - :white_check_mark: [AI Alt Text Generator](https://svgviewer.app/svg-converter) ：免费生成 alt 文本，创建 SEO 友好且易于理解的图片描述，支持多语言，无需登录。
 
 ### 2025 年 4 月 19 号添加
